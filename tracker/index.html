@@ -387,6 +387,18 @@ const PATCHES = [
   { id:'t50', details: D('Family read-through, then submit in the Canada Council portal. The start date must be after the day we submit.', '“Your start date must be after the date of submission.”'),
     source:`${CCA}, Basic Information help panel` },
  ]},
+ { id: 'r2-oct7', tasks: [
+  { id:'t06', title:'Screenshot remaining CCA screens once the earlier screens are filled in', due:'2026-11-27',
+    details: D('Take screenshots of the four Canada Council screens we have not seen yet: the Expenses tab of the budget, Last details, Support material, and Declaration. The portal only opens each screen after the ones before it are filled in, so this waits until the written answers are entered.', null),
+    needs:'Earlier CCA screens filled in', source:`${CCA}; Jeff, Oct 7, 2026` },
+  { id:'t30', status:'done', notes:'Decided Oct 7: request the full $15,000.',
+    details: D('Decided: we ask BCHDP for the full $15,000. That means our cash must be at least $7,500, and the costs paid in cash (BCHDP money plus ours) must add up to at least $22,500.', '“The Learning Centre will provide matching financial contributions for digitization projects to a yearly maximum of $15,000 per applicant.” (Program Description)') },
+  { id:'t31', details: D('Fill in the two BCHDP budget tables (money in, money out). Each line must say where the money comes from. With a $15,000 request, cash costs must total at least $22,500 ($15,000 from BCHDP plus at least $7,500 from us); volunteer hours are added on top as in-kind. Some things cannot count as our contribution, such as partners’ in-kind help and publicity costs.', '“For each budget line, please specify if money will be from BCHDP funding, applicant cash contribution, applicant in-kind contribution, or other sources (e.g. additional grants.)” (Budget)') },
+ ]},
+ { id: 'r3-budget-link', tasks: [
+  { id:'t31', notes:'Working budget (fill amounts here; the BCHDP tab mirrors the form): https://docs.google.com/spreadsheets/d/1sH4hMj6XcTivza7WJP9xe7msi1It_urozfG_RouyAR0/edit' },
+  { id:'t47', notes:'Working budget (CCA tab): https://docs.google.com/spreadsheets/d/1sH4hMj6XcTivza7WJP9xe7msi1It_urozfG_RouyAR0/edit' },
+ ]},
 ];
 
 /* ===== State ===== */
@@ -543,7 +555,7 @@ function render() {
     html += `<tr class="task st-${esc(t.status)}" data-id="${esc(t.id)}">
       <td><div class="title">${esc(t.title)}${t.blocker && t.status !== 'done' ? '<span class="flag">BLOCKER</span>' : ''}</div>
         ${t.needs ? `<div class="needs">${esc(t.needs)}</div>` : ''}
-        ${t.notes ? `<div class="notes">${esc(t.notes)}</div>` : ''}
+        ${t.notes ? `<div class="notes">${linkify(t.notes)}</div>` : ''}
         ${t.details || t.source ? `<details class="more-info"><summary>Details</summary>${t.details ? t.details.split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join('') : ''}${t.source ? `<p class="src">Source: ${linkify(t.source)}</p>` : ''}</details>` : ''}</td>
       <td class="c-owner" data-label="Owner">${esc(t.owner || '—')}</td>
       <td class="c-size"><span class="size ${esc(t.size)}">${esc(t.size || '?')}</span></td>
