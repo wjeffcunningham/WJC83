@@ -55,8 +55,7 @@ C = "/archive/writing/criticism/"
 folders.append(("Criticism", "Film &amp; culture criticism; reviews, essays, and reflections.", [
     R("Big Ick Energy &mdash; on Showtime&rsquo;s <cite>The Curse</cite> (S01E01)", "2023-05-01", "PDF", 1249245, C+"2023-05-01-big-ick-energy.pdf", 3,
       "In today&rsquo;s cynical world, what even constitutes poor taste?",
-      [("v1", C+quote("2022-11-23-bad-vibe-city(v1).pdf")), ("v1.1", C+quote("2022-11-23-bad-vibe-city(v1.1).pdf")),
-       ("v1.2", C+quote("2022-11-24-bad-vibe-city(1.2.1).pdf")), ("v1.4", C+quote("2022-12-01-bad-vibe-city(1.4.3).pdf"))]),
+      [("v1", None), ("v1.1", None), ("v1.2", None), ("v1.4", None)]),
     R("Review: <cite>Colossal Cave Adventure VR</cite>", "2023-03-09", "PDF", 73632, C+"2023-03-09-colossal-cave-review.pdf", 3,
       "Ken &amp; Roberta Williams&rsquo;s VR remake of <cite>Colossal Cave Adventure</cite> (1977), the first ever computer-based text-adventure game."),
     R("Extinction: Amazon and the End of the American Entrepreneur", "2020-02-11", "PDF", 4433052, C+"2020-02-11-extinction.pdf", 4,
@@ -220,7 +219,7 @@ def row(r):
     if r["note"]:
         name += f' <span class="note">({r["note"]})</span>'
     cap = f'<span class="cap">{r["cap"]}</span>' if r["cap"] else ""
-    alt = "".join(f' <a href="{escape(h, quote=True)}">{l}</a>' for l, h in r["alt"])
+    alt = "".join(f' <a href="{escape(h, quote=True)}">{l}</a>' if h else f' <span class="off">{l}</span>' for l, h in r["alt"])
     ty = r["ty"] + (f'<span class="alt">{alt}</span>' if alt else "")
     tab = ' tabindex="0"' if r["cap"] else ""
     cls = f't{r["tier"]}' + (" has-cap" if r["cap"] else "")
@@ -270,7 +269,7 @@ html = f"""<!doctype html>
     <p class="role">Writer</p>
   </div>
   <figure class="hero" tabindex="0">
-    <img src="/assets/hero.jpeg" alt="Street photograph" width="600" height="800">
+    <a href="/assets/hero.jpeg"><img src="/assets/hero.jpeg" alt="Street photograph" width="600" height="800"></a>
     <figcaption>Photo by WJC, <cite>The 7 Seas</cite>.</figcaption>
   </figure>
 </header>
@@ -286,15 +285,17 @@ html = f"""<!doctype html>
 </body>
 </html>
 """
-# Trademark marks: first use in the listing, plus a notice in the footer.
-TM = [("VVIP", "&trade;"), ("Magic: The Gathering", "&reg;"), ("Wizards of the Coast", "&reg;"), ("Star City Games", "&reg;"), ("TCGplayer", "&trade;")]
+
+html = html.replace("<footer>W. Jeff Cunningham &middot; Vancouver, BC</footer>",
+    "<footer>&copy; 1998-2026 W. Jeff Cunningham. All rights reserved. Vancouver, BC. "
+    "<a href=\"/notices/\">Notices</a> (copyright, trademarks)</footer>")
+
+# Trademark marks at first use in the listing (none on VVIP).
+TM = [("Magic: The Gathering", "&reg;"), ("Wizards of the Coast", "&reg;"), ("Star City Games", "&reg;"), ("TCGplayer", "&trade;")]
 head, sep, rest = html.partition("<main>")
 for mark, sym in TM:
     rest = rest.replace(mark, mark + sym, 1)
 html = head + sep + rest
-html = html.replace("<footer>W. Jeff Cunningham &middot; Vancouver, BC</footer>",
-    "<footer>&copy; 1998-2026 W. Jeff Cunningham. All rights reserved. Vancouver, BC. "
-    "<a href=\"/notices/\">Notices</a> (copyright, trademarks)</footer>")
 
 ASCII = [("&mdash;", "-"), ("\u2014", "-"), ("&ndash;", "-"), ("\u2013", "-"),
          ("&rsquo;", "'"), ("&lsquo;", "'"), ("\u2019", "'"), ("\u2018", "'"),

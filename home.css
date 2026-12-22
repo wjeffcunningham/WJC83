@@ -30,9 +30,10 @@ header { display: flex; justify-content: space-between; align-items: flex-end; g
 h1 { margin: 0; font-size: 1.5rem; font-weight: bold; }
 .role { margin: 0.15rem 0 0; color: var(--muted); }
 .hero { flex: none; margin: 0; position: relative; width: 8rem; }
+@media (min-width: 52rem) { header { align-items: flex-start; } .hero { width: 40%; max-width: 26rem; } }
 .hero img { display: block; width: 100%; height: auto; }
 .hero figcaption, .cap { display: none; }
-.hero:hover figcaption, .hero:focus figcaption { display: block; position: absolute; left: 0; right: 0; top: 100%; padding: 0.25rem 0; font-size: 11px; color: var(--muted); background: #fff; }
+.hero:hover figcaption, .hero:focus-within figcaption { display: block; position: absolute; left: 0; right: 0; top: 100%; padding: 0.25rem 0; font-size: 11px; color: var(--muted); background: #fff; }
 
 /* Folder jump list */
 nav { padding: 0.6rem 0; line-height: 1.8; border-bottom: 1px solid var(--rule); color: var(--muted); }
@@ -56,6 +57,7 @@ td.sz { text-align: right; }
 td.ty { color: var(--muted); }
 .alt a { margin-left: 0.15rem; }
 .note { color: var(--muted); }
+.alt .off { margin-left: 0.15rem; color: #bbb; }
 
 tr.has-cap { cursor: default; }
 tr:hover td { background: var(--hover); }
