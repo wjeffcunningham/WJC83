@@ -88,3 +88,5 @@ footer { margin-top: 2.5rem; padding-top: 0.6rem; border-top: 1px solid var(--in
 .notices p { margin: 0 0 0.6rem; }
 
 .off { color: #aaa; }
+details > summary { cursor: pointer; }
+summary h2 { display: inline; }
