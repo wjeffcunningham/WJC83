@@ -1,8 +1,7 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Week in Review (Sideboard) Archive | WJC83</title>
   <link rel="stylesheet" href="../../../../style.css">
   <style>
@@ -14,8 +13,6 @@
     .item { padding:.65rem 0; border-bottom: 1px dashed rgba(0,0,0,.2); }
     .item a { color: var(--ink, #000); text-decoration: none; font-weight: bold; }
     .meta { font-size:.9rem; opacity:.7; }
-    .msg { padding:.5rem .75rem; border:1px solid #ddd; border-radius:6px; margin:.75rem 0; background:#f6fff6; }
-    .err { background:#fff6f6; border-color:#f1c5c5; }
     .pills { display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.35rem; }
     .pills a { display:inline-block; padding:.25rem .55rem; border:1px solid rgba(0,0,0,.12); border-radius:999px; font-size:.85rem; text-decoration:none; color:var(--ink); }
     .pills a:hover { background: rgba(0,0,0,.04); }
@@ -29,54 +26,51 @@
       <p><a href="../../..">← Back to Archive</a></p>
     </header>
 
-    <div id="status" class="msg">Loading…</div>
-    <section id="list" class="list"></section>
+    <section id="list" class="list">
+        <div class="item">
+          <div><a href="./Giant-Sized Week in Review_ June 18-July 1.pdf" target="_blank" rel="noopener">Giant-Sized Week in Review: June 18–July 1</a></div>
+          <div class="meta">2003-07-03 • Sideboard.com</div>
+          <div class="pills"><a href="./Giant-Sized Week in Review_ June 18-July 1.pdf" target="_blank" rel="noopener">PDF</a><a href="https://web.archive.org/web/20030729214125/http://www.wizards.com/default.asp?x=sideboard/feature/20030703a" target="_blank" rel="noopener">Wayback</a></div>
+        </div>
+      
+        <div class="item">
+          <div><a href="./Week in Review_ July 2-8.pdf" target="_blank" rel="noopener">Week in Review: July 2–8</a></div>
+          <div class="meta">2003-07-09 • Sideboard.com</div>
+          <div class="pills"><a href="./Week in Review_ July 2-8.pdf" target="_blank" rel="noopener">PDF</a><a href="https://web.archive.org/web/20030805015050/http://www.wizards.com/default.asp?x=sideboard/wir/20030709" target="_blank" rel="noopener">Wayback</a></div>
+        </div>
+      
+        <div class="item">
+          <div><a href="./Week in Review_ June 11-17.pdf" target="_blank" rel="noopener">Week in Review: June 11–17</a></div>
+          <div class="meta">2003-06-18 • Sideboard.com</div>
+          <div class="pills"><a href="./Week in Review_ June 11-17.pdf" target="_blank" rel="noopener">PDF</a><a href="https://web.archive.org/web/20030626034107/http://www.wizards.com/default.asp?x=sideboard/wir/20030618" target="_blank" rel="noopener">Wayback</a></div>
+        </div>
+      
+        <div class="item">
+          <div><a href="./Week in Review_ June 4-10.pdf" target="_blank" rel="noopener">Week in Review: June 4–10</a></div>
+          <div class="meta">2003-06-11 • Sideboard.com</div>
+          <div class="pills"><a href="./Week in Review_ June 4-10.pdf" target="_blank" rel="noopener">PDF</a><a href="https://web.archive.org/web/20030813052914/http://www.wizards.com/default.asp?x=sideboard/wir/20030611" target="_blank" rel="noopener">Wayback</a></div>
+        </div>
+      
+        <div class="item">
+          <div><a href="./Week in Review_ May 27-June 3.pdf" target="_blank" rel="noopener">Week in Review: May 27–June 3</a></div>
+          <div class="meta">2003-06-05 • Sideboard.com</div>
+          <div class="pills"><a href="./Week in Review_ May 27-June 3.pdf" target="_blank" rel="noopener">PDF</a><a href="https://web.archive.org/web/20030704215035/http://wizards.com/default.asp?x=sideboard/wir/20030605a" target="_blank" rel="noopener">Wayback</a></div>
+        </div>
+      
+        <div class="item">
+          <div><a href="./Chewing the Fat_ Scourge.pdf" target="_blank" rel="noopener">Chewing the Fat: Scourge</a></div>
+          <div class="meta">2003-06-06 • Sideboard.com</div>
+          <div class="pills"><a href="./Chewing the Fat_ Scourge.pdf" target="_blank" rel="noopener">PDF</a><a href="https://web.archive.org/web/20030627031254/http://wizards.com/default.asp?x=sideboard/feature/20030606a" target="_blank" rel="noopener">Wayback</a></div>
+        </div>
+      
+        <div class="item">
+          <div><a href="./Inside Magic Colony.pdf" target="_blank" rel="noopener">Inside Magic Colony</a></div>
+          <div class="meta">2003-05-29 • Sideboard.com</div>
+          <div class="pills"><a href="./Inside Magic Colony.pdf" target="_blank" rel="noopener">PDF</a><a href="https://web.archive.org/web/20030703160628/http://www.wizards.com/default.asp?x=sideboard/feature/20030529a" target="_blank" rel="noopener">Wayback</a></div>
+        </div>
+      </section>
   </div>
 
-  <script>
-  (async function () {
-    const status = document.getElementById('status');
-    const container = document.getElementById('list');
+<footer class="rights" style="max-width:860px;margin:2.5rem auto 2rem;padding:.6rem 1rem 0;border-top:1px solid #000;font:13px/1.5 Arial,Helvetica,sans-serif;color:#666">© 1998-2026 W. Jeff Cunningham. All rights reserved. <a href="/notices/" style="color:inherit">Notices</a></footer>
 
-    const pillRow = (it) => {
-      const pills = [];
-      if (it.url) pills.push(`<a href="${it.url}" target="_blank" rel="noopener">PDF</a>`);
-      if (it.external) pills.push(`<a href="${it.external}" target="_blank" rel="noopener">Wayback</a>`);
-      return pills.length ? `<div class="pills">${pills.join('')}</div>` : '';
-    };
-
-    try {
-      const res = await fetch('./manifest.json', { cache: 'no-store' });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const data = await res.json();
-
-      const items = Array.isArray(data.items) ? data.items.slice() : [];
-
-      // Sort: explicit order desc, then date desc, then title
-      items.sort((a,b) => {
-        const ao = Number(b.order||0) - Number(a.order||0);
-        if (ao !== 0) return ao;
-        const dd = String(b.date||'').localeCompare(String(a.date||''));
-        if (dd !== 0) return dd;
-        return String(a.title||'').localeCompare(String(b.title||''));
-      });
-
-      container.innerHTML = items.map(it => `
-        <div class="item">
-          <div><a href="${it.url || it.external || '#'}" target="_blank" rel="noopener">${it.title || it.filename || 'Untitled'}</a></div>
-          <div class="meta">${[it.date || '', it.source || ''].filter(Boolean).join(' • ')}</div>
-          ${pillRow(it)}
-        </div>
-      `).join('') || '<div class="item">No items yet.</div>';
-
-      status.textContent = `Loaded ${items.length} items.`;
-    } catch (err) {
-      console.error(err);
-      status.classList.add('err');
-      status.textContent = `Error loading manifest: ${err.message}`;
-    }
-  })();
-  </script>
-<footer class="rights" style="max-width:860px;margin:2.5rem auto 2rem;padding:.6rem 1rem 0;border-top:1px solid #000;font:13px/1.5 Arial,Helvetica,sans-serif;color:#666">&copy; 1998-2026 W. Jeff Cunningham. All rights reserved. <a href="/notices/" style="color:inherit">Notices</a></footer>
-</body>
-</html>
+</body></html>

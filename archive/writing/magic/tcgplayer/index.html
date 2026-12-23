@@ -1,13 +1,11 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TCGplayer Archive | Magic | WJC83</title>
   <link rel="stylesheet" href="../../../../style.css">
   <style>
     .wrap{max-width:900px;margin:1.25rem auto 3rem;padding:0 1rem;text-align:left}
-    .msg{padding:.65rem .9rem;border:1px solid rgba(0,0,0,.12);border-radius:8px;margin:.5rem 0}
     .ok{background:rgba(0,255,0,.06)} .err{background:rgba(255,0,0,.06)}
 
     ul{list-style:none;padding:0}
@@ -34,75 +32,39 @@
   <div class="wrap">
     <header>
       <h1>TCGplayer Archive</h1>
-      <p class="msg ok" id="status">Loading…</p>
+      
     </header>
     <main>
-      <ul id="list"></ul>
+      <ul id="list">
+      <li class="item">
+        <div class="thumb-box"><img class="thumb-img" src="../../../../assets/thumbs/mongrel.jpg" alt=""></div>
+        <div class="item-body">
+          <div class="title">
+            <a href="https://www.tcgplayer.com/content/article/The-End-of-the-Magic-The-Gathering-Pro-Tour/ca36d9c5-0a18-48a8-9f08-cc80e2889314/" target="_blank" rel="noopener">The End of the <i>Magic: The Gathering</i> Pro Tour</a>
+            
+          </div>
+          <div class="meta">2020-03-18</div>
+          <div>The numbers, the history, the significance—it's all finally been scrambled.</div>
+          <div class="pills"><a href="The End of the Magic_ The Gathering Pro Tour _ TCGplayer.pdf" target="_blank" rel="noopener">PDF</a></div>
+        </div>
+      </li>
+    
+      <li class="item">
+        <div class="thumb-box"><img class="thumb-img" src="../../../../assets/thumbs/mongrel.jpg" alt=""></div>
+        <div class="item-body">
+          <div class="title">
+            <a href="https://www.tcgplayer.com/content/article/Lands-and-Spells/1ffc0dff-c878-42e3-94f8-be1647f32f04/?srsltid=AfmBOopKzQLuzFrVpyWHI3-5F94ml1Dz3p2080apd_sxVOCcJb-o0aLz" target="_blank" rel="noopener">Lands and Spells **GP Vancouver 2019 — Modern Masters Limited (3rd Place)**</a>
+            
+          </div>
+          <div class="meta">2019-12-27</div>
+          <div>Long live the Pro Tour.</div>
+          <div class="pills"><a href="Lands and Spells _ TCGplayer.pdf" target="_blank" rel="noopener">PDF</a></div>
+        </div>
+      </li>
+    </ul>
     </main>
   </div>
 
-  <script>
-  const MANIFEST = './manifest.json?v=4';
-  const $ = (s,c=document)=>c.querySelector(s);
-  const listEl = $('#list'), statusEl=$('#status');
+<footer class="rights" style="max-width:860px;margin:2.5rem auto 2rem;padding:.6rem 1rem 0;border-top:1px solid #000;font:13px/1.5 Arial,Helvetica,sans-serif;color:#666">© 1998-2026 W. Jeff Cunningham. All rights reserved. <a href="/notices/" style="color:inherit">Notices</a></footer>
 
-  const isAbs = s => /^https?:\/\//i.test(s) || /^\/\//.test(s);
-  const toHref = s => (!s ? '' : (isAbs(s) ? s : s));
-  const prettyDate = d => (typeof d==='string' && /^\d{4}-\d{2}-\d{2}/.test(d)) ? d.slice(0,10) : '';
-
-  async function loadJSON(url){
-    const r=await fetch(url,{cache:'no-store'});
-    if(!r.ok) throw new Error(url+' '+r.status);
-    return r.json();
-  }
-
-  // Only show Local and PDF pills (not the primary external)
-  function linkPills(it, primary){
-    const pills=[];
-    if(it.path_html && it.path_html !== primary) pills.push(`<a href="${toHref(it.path_html)}" target="_blank" rel="noopener">Local</a>`);
-    if(it.pdf && it.pdf !== primary)           pills.push(`<a href="${toHref(it.pdf)}" target="_blank" rel="noopener">PDF</a>`);
-    return pills.length?`<div class="pills">${pills.join('')}</div>`:'';
-  }
-
-  function accoladeBadge(text){
-    return text ? `<span class="accolade">${text}</span>` : '';
-  }
-
-  function renderItem(it){
-    const primary = it.external || it.path_html || it.pdf || '';
-    const thumb = it.thumbnail ? `<div class="thumb-box"><img class="thumb-img" src="${toHref(it.thumbnail)}" alt=""></div>` : '';
-    return `
-      <li class="item">
-        ${thumb}
-        <div class="item-body">
-          <div class="title">
-            <a href="${toHref(primary)}" target="_blank" rel="noopener">${it.title}</a>
-            ${accoladeBadge(it.accolade)}
-          </div>
-          <div class="meta">${prettyDate(it.date)}</div>
-          ${it.blurb ? `<div>${it.blurb}</div>` : ''}
-          ${linkPills(it, primary)}
-        </div>
-      </li>
-    `;
-  }
-
-  async function render(){
-    try{
-      const data=await loadJSON(MANIFEST);
-      const items=(data.items||[]).slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
-      listEl.innerHTML=items.map(renderItem).join('');
-      statusEl.textContent=`Loaded ${items.length} articles.`;
-      statusEl.classList.add('ok');statusEl.classList.remove('err');
-    }catch(e){
-      console.error(e);
-      statusEl.textContent='Error: '+e.message;
-      statusEl.classList.add('err');statusEl.classList.remove('ok');
-    }
-  }
-
-  render();
-  </script>
-<footer class="rights" style="max-width:860px;margin:2.5rem auto 2rem;padding:.6rem 1rem 0;border-top:1px solid #000;font:13px/1.5 Arial,Helvetica,sans-serif;color:#666">&copy; 1998-2026 W. Jeff Cunningham. All rights reserved. <a href="/notices/" style="color:inherit">Notices</a></footer>
-</body>
-</html>
+</body></html>
