@@ -11,13 +11,15 @@
       "slug": "card-evaluation",
       "title": "Card Evaluation",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/card-evaluation/"
+      "html": "./articles/card-evaluation/",
+      "date": "2007-05-19"
     },
     {
       "slug": "getting-better-at-sealed",
       "title": "Getting Better at Sealed",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/getting-better-at-sealed/"
+      "html": "./articles/getting-better-at-sealed/",
+      "date": "2006-12-09"
     },
     {
       "slug": "god-of-magic-an-interview-with-richard-garfield-star-city-games",
@@ -29,169 +31,197 @@
       "slug": "in-game-protocol",
       "title": "In-Game Protocol",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/in-game-protocol/"
+      "html": "./articles/in-game-protocol/",
+      "date": "2007-02-10"
     },
     {
       "slug": "introducing-sideboards",
       "title": "Introducing Sideboards",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/introducing-sideboards/"
+      "html": "./articles/introducing-sideboards/",
+      "date": "2007-01-13"
     },
     {
       "slug": "introduction-to-bluffing",
       "title": "Introduction to Bluffing",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/introduction-to-bluffing/"
+      "html": "./articles/introduction-to-bluffing/",
+      "date": "2007-05-12"
     },
     {
       "slug": "introduction-to-combat",
       "title": "Introduction to Combat",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/introduction-to-combat/"
+      "html": "./articles/introduction-to-combat/",
+      "date": "2007-07-21"
     },
     {
       "slug": "introduction-to-efficiency",
       "title": "Introduction to Efficiency",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/introduction-to-efficiency/"
+      "html": "./articles/introduction-to-efficiency/",
+      "date": "2007-07-07"
     },
     {
       "slug": "introduction-to-inevitability",
       "title": "Introduction to Inevitability",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/introduction-to-inevitability/"
+      "html": "./articles/introduction-to-inevitability/",
+      "date": "2007-05-05"
     },
     {
       "slug": "introduction-to-innovation",
       "title": "Introduction to Innovation",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/introduction-to-innovation/"
+      "html": "./articles/introduction-to-innovation/",
+      "date": "2007-07-28"
     },
     {
       "slug": "introduction-to-mana-base-part-2",
       "title": "Introduction to Mana Base, Part 2",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/introduction-to-mana-base-part-2/"
+      "html": "./articles/introduction-to-mana-base-part-2/",
+      "date": "2007-02-24"
     },
     {
       "slug": "introduction-to-mana-base",
       "title": "Introduction to Mana base",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/introduction-to-mana-base/"
+      "html": "./articles/introduction-to-mana-base/",
+      "date": "2007-02-17"
     },
     {
       "slug": "lessons-learned",
       "title": "Lessons Learned",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/lessons-learned/"
+      "html": "./articles/lessons-learned/",
+      "date": "2007-08-04"
     },
     {
       "slug": "mana-base-walkthrough",
       "title": "Mana Base Walkthrough",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/mana-base-walkthrough/"
+      "html": "./articles/mana-base-walkthrough/",
+      "date": "2007-03-10"
     },
     {
       "slug": "managing-mana-screw",
       "title": "Managing Mana Screw",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/managing-mana-screw/"
+      "html": "./articles/managing-mana-screw/",
+      "date": "2007-04-28"
     },
     {
       "slug": "metagame-workshop",
       "title": "Metagame Workshop",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/metagame-workshop/"
+      "html": "./articles/metagame-workshop/",
+      "date": "2007-06-23"
     },
     {
       "slug": "playing-against-aggro",
       "title": "Playing Against Aggro",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/playing-against-aggro/"
+      "html": "./articles/playing-against-aggro/",
+      "date": "2007-06-09"
     },
     {
       "slug": "playing-against-combo",
       "title": "Playing Against Combo",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/playing-against-combo/"
+      "html": "./articles/playing-against-combo/",
+      "date": "2007-06-16"
     },
     {
       "slug": "playing-against-control",
       "title": "Playing Against Control",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/playing-against-control/"
+      "html": "./articles/playing-against-control/",
+      "date": "2007-06-02"
     },
     {
       "slug": "playing-the-game",
       "title": "Playing the Game",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/playing-the-game/"
+      "html": "./articles/playing-the-game/",
+      "date": "2007-06-30"
     },
     {
       "slug": "sealed-deck-walkthrough",
       "title": "Sealed Deck Walkthrough",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/sealed-deck-walkthrough/"
+      "html": "./articles/sealed-deck-walkthrough/",
+      "date": "2006-12-16"
     },
     {
       "slug": "seven-steps-to-a-better-mana-base",
       "title": "Seven Steps to a Better Mana Base",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/seven-steps-to-a-better-mana-base/"
+      "html": "./articles/seven-steps-to-a-better-mana-base/",
+      "date": "2007-03-03"
     },
     {
       "slug": "strategies-and-techniques-for-booster-draft",
       "title": "Strategies and Techniques for Booster Draft",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/strategies-and-techniques-for-booster-draft/"
+      "html": "./articles/strategies-and-techniques-for-booster-draft/",
+      "date": "2007-05-26"
     },
     {
       "slug": "tactical-protocol-introduction-to-information-resources",
       "title": "Tactical Protocol: Introduction to Information & Resources",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/tactical-protocol-introduction-to-information-resources/"
+      "html": "./articles/tactical-protocol-introduction-to-information-resources/",
+      "date": "2007-04-21"
     },
     {
       "slug": "tactical-protocol-your-opponents-turn",
       "title": "Tactical Protocol: Your Opponent's Turn",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/tactical-protocol-your-opponents-turn/"
+      "html": "./articles/tactical-protocol-your-opponents-turn/",
+      "date": "2007-04-14"
     },
     {
       "slug": "tactical-protocol-your-own-turn",
       "title": "Tactical Protocol: Your Own Turn",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/tactical-protocol-your-own-turn/"
+      "html": "./articles/tactical-protocol-your-own-turn/",
+      "date": "2007-04-07"
     },
     {
       "slug": "ten-beginner-mistakes",
       "title": "Ten Beginner Mistakes",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/ten-beginner-mistakes/"
+      "html": "./articles/ten-beginner-mistakes/",
+      "date": "2007-07-14"
     },
     {
       "slug": "what-are-the-formats",
       "title": "What Are The Formats?",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/what-are-the-formats/"
+      "html": "./articles/what-are-the-formats/",
+      "date": "2007-01-20"
     },
     {
       "slug": "what-is-the-metagame",
       "title": "What is the Metagame?",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/what-is-the-metagame/"
+      "html": "./articles/what-is-the-metagame/",
+      "date": "2007-01-06"
     },
     {
       "slug": "your-first-sealed-deck",
       "title": "Your First Sealed Deck",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/your-first-sealed-deck/"
+      "html": "./articles/your-first-sealed-deck/",
+      "date": "2006-12-02"
     },
     {
       "slug": "your-first-tournament",
       "title": "Your First Tournament",
       "source": "WotC (Magic Academy)",
-      "html": "./articles/your-first-tournament/"
+      "html": "./articles/your-first-tournament/",
+      "date": "2007-02-03"
     },
     {
       "slug": "magic-academy-archive-wjc83",
