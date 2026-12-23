@@ -1,8 +1,7 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Notes | WJC83</title>
   <link rel="stylesheet" href="../style.css">
   <style>
@@ -17,79 +16,113 @@
 <body>
   <header class="site-header"><h1 class="site-title">Notes</h1></header>
   <main class="wrap" id="app">
-    <div id="status">Loading…</div>
-    <div id="list"></div>
+    
+    <div id="list"><article class="note-card">
+            <div class="note-meta">2025-09-27</div>
+            <article class="note"><h2 class="note-title" aria-label="#PREMODERN UPDATE">#PREMODERN UPDATE</h2><div><br><h1> UPDATE</h1></div>
+
+<div><br></div>
+<div>Fishsticks <b>[BUDGET-FRIENDLY &lt;$300&gt;]</b><br></div>
+<div>4x Curiosity (exo) [Draw] </div>
+<div>4x Daze (nem) [Counters] </div>
+<div>4x Foil (pcy) [Removal] </div>
+<div>4x Gush (mmq) [Draw] </div>
+<div>20x Snow-Covered Island (ice) 335</div>
+<div>4x Lord of Atlantis (tsb) [Anthem] </div>
+<div>4x Manta Riders (tmp) [Evasion] </div>
+<div>4x Merfolk Looter (exo) [Draw] </div>
+<div>4x Tidal Warrior (sth) [Evasion] </div>
+<div>4x Waterfront Bouncer (vma) [Removal] </div>
+<div>4x Winter Orb (5ed) [Stax] </div>
+<div><br></div>
+<div>4x Annul (wc04) [Sideboard] </div>
+<div>4x Chill (wc00) [Sideboard] </div>
+<div>4x Submerge (wc00) [Sideboard] </div>
+<div>3x Wasteland (wc98) [Sideboard,Land] </div>
+<div><br></div>
+</article>
+          </article><article class="note-card">
+            <div class="note-meta">2025-09-27</div>
+            <article class="note">
+  <h2 class="note-title" aria-label="#REVIEWS">#REVIEWS</h2>
+
+  <style>
+    .stars {
+      font-size: 1.2em;
+      color: gold;
+      letter-spacing: 0.1em;
+    }
+  </style>
+
+  <div class="review">
+    <h3>The Pursuit of Happyness (2006)</h3>
+    <p class="stars">★★★★★</p>
+    <p>
+      Weird movie. Anticipates the “Dhar Mann” (YouTube) simple-to-the-point-of-being warped moral parable propaganda, recent Zemeckis films, etc. 
+      At the same time has a deeply moving message.
+    </p>
+    <p>
+      The movie totally abstracts from the threat of systemic racism. Will Smith suffers the obliviousness of his white colleagues 
+      and predatory internship laws time and time again without as much as noticing them as such, is pushed to the absolute brink 
+      by hardships of various kinds, but eventually perseveres and gets a job for which he is eminently qualified.
+    </p>
+    <p>
+      But he also proves to himself that his will to sincerely pursue happiness in his most strongly felt and best reasoned understanding of the term 
+      simply wouldn’t go unmet by the cosmos; or that if it didn’t, it wouldn’t be on account of his lack of faith.
+    </p>
+    <p><em>Will and Jaden take up 90% of the screen time and are fantastic together in these roles.</em></p>
+  </div>
+
+  <hr>
+
+  <div class="review">
+    <h3>Suits S1E7 “Play the Man”</h3>
+    <p class="stars">★★★☆☆</p>
+    <p>
+      The lead guy has hair like a bird, and the older (straight in the show) lawyer is giving queen. 
+      Super tropey, sound-stagey, generic; bland. Kind of interesting to learn about legal stuff a bit though, 
+      and it’s a nice chill de-stress.
+    </p>
+    <p>
+      It’s not exactly <em>Mad Men</em> but… Markle sparkles.
+    </p>
+    <p><small>Update: This has 9 seasons?! Katherine Heigl??</small></p>
+  </div>
+
+  <hr>
+
+  <div class="review">
+    <h3>Weapons (2025)</h3>
+    <p class="stars">★★★★★</p>
+    <p>
+      Crazy movie — Nolan’s <em>Inception</em> experiments channelled into horror utility. The narrative disarray 
+      sets us up to be stuck with The Witch for the last 2/3rds of the movie. Like an “ideological” (Plato) 3D pop-out effect.
+    </p>
+    <p>
+      Various forms of hypnosis; hypnosis, self-deception as sin; contemporary “sin theatre”.
+    </p>
+    <p>
+      It seems like these days there’s only about one new movie a month, but the upside is that the ones they are making 
+      and that you do see feel more significant. Others are papery disposable.
+    </p>
+    <p>
+      Much prefer this to slick “dark mode” A24 epic era (Eggers), “du jour” casting violence-porn hero’s journey — 
+      but maybe I was too hard on it.
+    </p>
+  </div>
+
+  <hr>
+
+  <div class="review">
+    <h3>VVIP24 — “Arcade Water”</h3>
+    <p class="stars">★★★★☆</p>
+    <p>
+      Charming debut from these Vancouver specials. 
+      <a href="https://www.youtube.com/@VVVVIIPP25" target="_blank" rel="noopener">Watch on YouTube</a>.
+    </p>
+  </div>
+</article>
+          </article></div>
   </main>
 
-  <script>
-    const INDEX_URL = './notes_index.json';
-
-    const $ = (s,c=document)=>c.querySelector(s);
-    const statusEl = $('#status');
-    const listEl = $('#list');
-
-    const fmtDate = iso => {
-      const m = (iso||'').match(/^(\d{4}-\d{2}-\d{2})/);
-      return m ? m[1] : '';
-    };
-
-    async function loadJSON(url){
-      const res = await fetch(url, {cache:'no-store'});
-      if(!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-      return res.json();
-    }
-
-    async function loadHTML(url){
-      const res = await fetch(url, {cache:'no-store'});
-      if(!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-      return res.text();
-    }
-
-    async function render(){
-      try{
-        const idx = await loadJSON(INDEX_URL);
-        const items = (idx.items||[]).slice()
-          .sort((a,b)=>(b.modified||'').localeCompare(a.modified||''));
-
-        if (!items.length) {
-          statusEl.textContent = '';
-          listEl.innerHTML = '<div class="empty-state">No notes yet.</div>';
-          return;
-        }
-
-        for(const it of items){
-          const html = await loadHTML(`./${it.slug}.html`);
-          const card = document.createElement('article');
-          card.className = 'note-card';
-
-          // Insert the exported <article> as-is
-          card.innerHTML = `
-            <div class="note-meta">${fmtDate(it.modified)}</div>
-            ${html}
-          `;
-
-          // Add accessibility label for title
-          const art = card.querySelector('article.note');
-          const titleEl = art?.querySelector('.note-title');
-          if (titleEl) {
-            titleEl.setAttribute('aria-label', titleEl.textContent.trim());
-          }
-
-          listEl.appendChild(card);
-        }
-
-        statusEl.textContent = `${items.length} note${items.length>1?'s':''}`;
-      } catch(e){
-        console.error(e);
-        statusEl.textContent = `Error loading notes: ${e.message}`;
-      }
-    }
-
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', render);
-    } else {
-      render();
-    }
-  </script>
-</body>
-</html>
+</body></html>

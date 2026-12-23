@@ -1,13 +1,11 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Academic Writing Archive | WJC83</title>
   <link rel="stylesheet" href="../../../style.css">
   <style>
     .wrap{max-width:900px;margin:1.25rem auto 3rem;padding:0 1rem;text-align:left}
-    .msg{padding:.6rem .9rem;border:1px solid rgba(0,0,0,.12);border-radius:8px;margin:.5rem 0}
     .ok{background:rgba(0,255,0,.06)} .err{background:rgba(255,0,0,.06)}
     .topbar{display:flex;justify-content:space-between;align-items:center;gap:.75rem;margin:.25rem 0 1rem}
     .topbar a{font-size:.95rem;opacity:.85;text-decoration:none;color:var(--ink,#111)}
@@ -41,119 +39,67 @@
   <main class="wrap" id="app">
     <div class="topbar">
       <a href="/archive/">← Back to Archive</a>
-      <div class="count" id="status">Loading…</div>
+      
     </div>
 
     <div class="filters" id="filters"></div>
-    <ul id="list"></ul>
-  </main>
-
-  <script>
-    const ROOT_MANIFEST = '../../manifest.json'; // relative to /archive/writing/academic/
-    const $ = (s,c=document)=>c.querySelector(s);
-
-    const prettyDate = d => (typeof d==='string' && /^\d{4}-\d{2}-\d{2}/.test(d)) ? d.slice(0,10) : '';
-    const byNewest = (a,b) => (b.date||'').localeCompare(a.date||'');
-
-    function primaryHref(it){
-      const local = (it.path_html || it.path || it.pdf || '').replace(/^\/*/,'');
-      if (local) return '/'+local;
-      return it.external || '';
-    }
-
-    function linkPills(it, hrefPrimary){
-      const pills = [];
-      if (it.pdf) pills.push(`<a href="/${it.pdf.replace(/^\/*/,'')}" target="_blank" rel="noopener">PDF</a>`);
-      if (it.external) pills.push(`<a href="${it.external}" target="_blank" rel="noopener">External</a>`);
-      if (hrefPrimary && it.external && hrefPrimary === it.external){
-        if (it.path_html) pills.push(`<a href="/${it.path_html.replace(/^\/*/,'')}" target="_blank" rel="noopener">Local</a>`);
-      }
-      return pills.length ? `<div class="pills">${pills.join('')}</div>` : '';
-    }
-
-    function itemLI(it){
-      const href = primaryHref(it);
-      const title = it.title || it.path_html || it.path || it.pdf || 'Untitled';
-      const bits = [prettyDate(it.date)];
-      if ((it.category||'').toLowerCase()==='academic' && it.school) bits.push(it.school);
-      const meta = bits.filter(Boolean).join(' • ');
-
-      if ((it.tier||99) === 2){
-        const thumb = it.thumbnail ? `<img class="thumb" src="/${it.thumbnail.replace(/^\/*/,'')}" alt="">` : '<div></div>';
-        return `
+    <ul id="list">
+        <li class="item">
+          <div class="title"><a href="/archive/writing/academic/2017-05-29-plato-and-the-platonic-tradition.pdf" target="_blank" rel="noopener">On the Variable Perception of Time in Proclus and Aristotle</a></div>
+          <div class="meta">2017-05-29 • KU Leuven</div>
+          <div>Does Aristotle, no less than Proclus, furnish an account of rarified time?</div>
+          
+        </li>
+      
           <li class="item tier-2">
             <div class="row">
-              ${thumb}
+              <img class="thumb" src="/assets/thumbs/thesis.png" alt="">
               <div>
-                <div class="title">${href ? `<a href="${href}" target="_blank" rel="noopener">${title}</a>` : title}</div>
-                <div class="meta">${meta}</div>
-                ${it.blurb?`<div>${it.blurb}</div>`:''}
-                ${linkPills(it, href)}
+                <div class="title"><a href="/archive/writing/academic/2016-12-17-thesis.pdf" target="_blank" rel="noopener">On the Implications for Aristotle’s <i>Poetics</i> of the Possible Correspondence Between the Hamartia of <i>Poetics</i> 13 and the Hamartema of <i>Nicomachean Ethics</i> V.8</a></div>
+                <div class="meta">2016-12-17 • KU Leuven</div>
+                <div>Hamartia as culpable mistake: integrating the <i>Poetics</i> into Aristotle’s moral psychology.</div>
+                
               </div>
             </div>
           </li>
-        `;
-      }
-
-      return `
+        
         <li class="item">
-          <div class="title">${href ? `<a href="${href}" target="_blank" rel="noopener">${title}</a>` : title}</div>
-          <div class="meta">${meta}</div>
-          ${it.blurb?`<div>${it.blurb}</div>`:''}
-          ${linkPills(it, href)}
+          <div class="title"><a href="/archive/writing/academic/2016-01-11-aquinas-in-context.pdf" target="_blank" rel="noopener">On the Discursive Intellect's Use of Phantasms in Aquinas's Theory of Cognition</a></div>
+          <div class="meta">2016-01-11 • KU Leuven</div>
+          <div>A (necessarily) confused first look.</div>
+          
         </li>
-      `;
-    }
+      
+        <li class="item">
+          <div class="title"><a href="/archive/writing/academic/2015-08-31-themes-in-medieval-philosophy.pdf" target="_blank" rel="noopener">Accounting for the Reflective Shift in Aquinas's Theory of Cognition</a></div>
+          <div class="meta">2015-08-31 • KU Leuven</div>
+          <div>New Research (Scarpelli-Cory): In Aquinas, reflection is <i>not</i> commensurate with the natural numbers.</div>
+          
+        </li>
+      
+        <li class="item">
+          <div class="title"><a href="/archive/writing/academic/2015-08-26-themes-in-metaphysics.pdf" target="_blank" rel="noopener">On the Role and Significance of Δύναμις / Ἐνέργεια κατὰ κίνησιν in Aristotle's Sublunar Natural Ontology</a></div>
+          <div class="meta">2015-08-26 • KU Leuven</div>
+          <div>Why does Aristotle, contra the Megarians, insist on the irreducibility of the Δύναμις/Ἐνέργεια κατὰ κίνησιν distinction?</div>
+          
+        </li>
+      
+        <li class="item">
+          <div class="title"><a href="/archive/writing/academic/2015-01-03-themes-in-ancient-philosophy.pdf" target="_blank" rel="noopener">On Phantasia's Tactual Aspect</a></div>
+          <div class="meta">2015-01-03 • KU Leuven</div>
+          <div>Aristotle on sense memory.</div>
+          
+        </li>
+      
+        <li class="item">
+          <div class="title"><a href="/archive/writing/academic/2013-06-05-strauss-UHS.pdf" target="_blank" rel="noopener">Strauss' Interpretation of Xenophon's <i>Hiero</i> and its Implications for the Organization of the UHS</a></div>
+          <div class="meta">2013-06-05 • Carleton</div>
+          <div>Unpacking Strauss' critique of the 'Universal Homogeneous State' "perhaps... fated to come."</div>
+          
+        </li>
+      </ul>
+  </main>
 
-    function buildFilters(items){
-      const filtersEl = $('#filters');
-      const subs = new Set();
-      for (const it of items){
-        const s = (it.subcategory||'').trim();
-        if (s) subs.add(s);
-      }
-      const subcats = Array.from(subs).sort((a,b)=>a.localeCompare(b));
-      if (!subcats.length){ filtersEl.innerHTML=''; return; }
+<footer class="rights" style="max-width:860px;margin:2.5rem auto 2rem;padding:.6rem 1rem 0;border-top:1px solid #000;font:13px/1.5 Arial,Helvetica,sans-serif;color:#666">© 1998-2026 W. Jeff Cunningham. All rights reserved. <a href="/notices/" style="color:inherit">Notices</a></footer>
 
-      const chips = [`<button class="chip active" data-sub="">All</button>`]
-        .concat(subcats.map(s=>`<button class="chip" data-sub="${s}">${s.replace(/-/g,' ')}</button>`));
-      filtersEl.innerHTML = chips.join('');
-
-      filtersEl.addEventListener('click', (e)=>{
-        const btn = e.target.closest('.chip'); if(!btn) return;
-        for (const el of filtersEl.querySelectorAll('.chip')) el.classList.remove('active');
-        btn.classList.add('active');
-        renderList(window.__ACADEMIC_ITEMS__, btn.dataset.sub || '');
-      });
-    }
-
-    function renderList(items, subFilter){
-      const list = $('#list');
-      const status = $('#status');
-      const arr = items
-        .filter(it => !subFilter || (it.subcategory||'')===subFilter)
-        .sort(byNewest);
-      list.innerHTML = arr.map(itemLI).join('');
-      status.textContent = `${arr.length} item${arr.length===1?'':'s'}`;
-    }
-
-    async function loadJSON(u){ const r=await fetch(u,{cache:'no-store'}); if(!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }
-
-    (async ()=>{
-      const status = $('#status');
-      try{
-        const root = await loadJSON(ROOT_MANIFEST);
-        const all = (root.items||[]);
-        const items = all.filter(it => (it.bucket==='writing') && ((it.category||'').toLowerCase()==='academic'));
-        window.__ACADEMIC_ITEMS__ = items.slice();
-        buildFilters(items);
-        renderList(items, '');
-      }catch(e){
-        status.textContent = `Error: ${e.message}`;
-        status.classList.add('err'); status.classList.remove('ok');
-      }
-    })();
-  </script>
-<footer class="rights" style="max-width:860px;margin:2.5rem auto 2rem;padding:.6rem 1rem 0;border-top:1px solid #000;font:13px/1.5 Arial,Helvetica,sans-serif;color:#666">&copy; 1998-2026 W. Jeff Cunningham. All rights reserved. <a href="/notices/" style="color:inherit">Notices</a></footer>
-</body>
-</html>
+</body></html>

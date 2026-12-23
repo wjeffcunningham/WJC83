@@ -1,8 +1,7 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Digital Exile: How I Got Banned for Life from AirBnB | WJC83.CA</title>
 <link rel="stylesheet" href="/style.css">
 <link rel="canonical" href="https://jacksoncunningham.medium.com/digital-exile-how-i-got-banned-for-life-from-airbnb-615434c6eeba">
@@ -144,41 +143,4 @@
     <p style="opacity:.75;font-size:.95rem">Source: Medium (local mirror). Published 2018-07-18.</p>
   </main>
 
-<script>
-(function(){
-  const root = document.querySelector('main.wrap') || document.body;
-
-  // a) move captions that are siblings into figure
-  root.querySelectorAll('figure').forEach(fig=>{
-    const next = fig.nextElementSibling;
-    if(next && !fig.querySelector('figcaption')){
-      const tag = (next.tagName||'').toLowerCase();
-      const looksCaption = ['p','em','span','div','figcaption'].includes(tag)
-                           && next.textContent.trim().length
-                           && !next.querySelector('img');
-      if(looksCaption){
-        const cap = document.createElement('figcaption');
-        cap.textContent = next.textContent.trim();
-        fig.appendChild(cap);
-        next.remove();
-      }
-    }
-  });
-
-  // b) unwrap nested figures
-  root.querySelectorAll('figure figure').forEach(inner=>{
-    const parent = inner.parentElement;
-    while(inner.firstChild) parent.insertBefore(inner.firstChild, inner);
-    inner.remove();
-  });
-
-  // c) wrap stray images
-  root.querySelectorAll('img').forEach(img=>{
-    if(img.closest('figure')) return;
-    const fig = document.createElement('figure');
-    img.replaceWith(fig); fig.appendChild(img);
-  });
-})();
-</script>
-</body>
-</html>
+</body></html>
