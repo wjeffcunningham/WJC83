@@ -632,7 +632,8 @@
         "Magic",
         "SCG"
       ],
-      "blurb": ""
+      "blurb": "",
+      "unavailable": true
     },
     {
       "title": "Because Somebody Had to Pt Barcelona Report (31st) Star City Games",
@@ -650,7 +651,8 @@
         "Magic",
         "SCG"
       ],
-      "blurb": ""
+      "blurb": "",
+      "unavailable": true
     },
     {
       "title": "Another Look At the Recent Standard Bannings Star City Games",

@@ -29,7 +29,8 @@
       "source": "The Dojo",
       "date": "1998-06-20",
       "format": "text",
-      "url": "./imp.980620jcu.txt"
+      "url": "./imp.980620jcu.txt",
+      "unavailable": true
     },
     {
       "filename": "jss.980611jcu.txt",
@@ -79,7 +80,8 @@
       "source": "The Dojo",
       "date": "1998-01-17",
       "format": "text",
-      "url": "./t2.980117jcu.txt"
+      "url": "./t2.980117jcu.txt",
+      "unavailable": true
     },
     {
       "filename": "t2.980111jcu.txt",
@@ -89,7 +91,8 @@
       "source": "The Dojo",
       "date": "1998-01-11",
       "format": "text",
-      "url": "./t2.980111jcu.txt"
+      "url": "./t2.980111jcu.txt",
+      "unavailable": true
     }
   ]
 }

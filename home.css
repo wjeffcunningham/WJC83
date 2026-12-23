@@ -86,3 +86,5 @@ footer { margin-top: 2.5rem; padding-top: 0.6rem; border-top: 1px solid var(--in
 .notices h2 { margin: 1.5rem 0 0.5rem; font-size: 1.125rem; }
 .notices h3 { margin: 1.5rem 0 0.25rem; font-size: 14px; }
 .notices p { margin: 0 0 0.6rem; }
+
+.off { color: #aaa; }
