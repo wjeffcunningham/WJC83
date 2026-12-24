@@ -1,0 +1,477 @@
+From: Jeff Cunningham [kbcunning@home.com]
+Sent: Wednesday, December 08, 1999 8:26 PM
+To: submissions@thedojo.com
+Subject: PT Chicago Report - Jeff Cunningham - 30th
+
+PT Chicago: Jeff Cunningham
+[WARNING- As usual this report is really random and has little to no
+semblance of a coherent narration. If you choose to read it you do so 
+at your own risk and with a vague understanding of the consequences. 
+I write this at a late hour without a spell check so be wary. And good 
+luck.]
+
+Day 1. Round 7. I'm playing against Rich Frangiosa, winner goes to Day
+2. Things are looking good. He's playing a Tinker deck, I'm playing
+recur. I won game 1 due to some well timed Orangutan, and it looks like
+I've just taken this game when I bust out a Null Rod. I say go. He
+doesn't do anything of significance and signals my turn. I stop him in
+his end phase and add a counter on to my wall of roots. "Survival". I
+pick up my deck and start thumbing through it nonchalantly. "JUDDDDDDGE!
+You don't have a survival in play!". 
+
+Stop.
+
+Rewind, back to two months ago in Vancouver, Canada. PT Chicago player
+packet just came in the mail. What the? I find out that all of the
+Junior Super Series players have received invites to the Pro Tour as a
+result of the changes in the JSS. Cool. The format's extended... I 
+played that once... I think I 0-2 dropped or something. Huh. It's 
+kind of funny. You try to qualify for the pro tour on so many occasions,
+sometimes it seems like it's impossible and then all of a sudden an
+invite's just dropped on your lap. As you know, I'm not one to look a
+gift horse in the mouth so I saddle up and start testing. For about a
+week. 
+
+With school and god knows how much else going on I haven't had much
+time for magic recently, and I can say quite seriously that I would have quit 
+if not for the free invite to keep my interest. My first instinct
+directs me towards Recur, mostly because it's about the only deck I've
+had any success with in the last couple years (most recently 11th at
+Junior Worlds and 5th at Canadian Nationals). I start testing it... and
+I'm finding that either my version or just the archetype in the current
+metagame - sucks. Huh. Over the next 5 weeks I halfassedly test fish,
+oath (briefly, I mean who listens to Flores ;) ), Necro and Suicide
+Black. Finally, with about a week to go in testing and no decks in mind
+I despondently sigh and reach for good old recur. I rebuild it from
+scratch, take out the duresses, lower the recur count and... It's
+running like a well oiled machine. Huh. I do some last minute testing
+with Terry Lau, Ryan Fuller and Jay Elarar and tweak the deck a little
+more. Finally I settle on it, the day before I leave for Chicago and
+decide to get the twenty something cards I'm missing for it (who trades
+away all their survivals and tradewinds?) in Chicago. 
+
+The Deck
+(Death2k) (StomptheJar2)
+4 Survival of the Fittest
+2 Living Death (Old School or no?)
+3 Recurring Nightmare 
+1 Lobotomy 
+1 Vampiric Tutor 
+3 Fyndhorn Elves
+4 Birds of Paradise
+1 Monk Realist
+1 Uktabi Orangutan (How good is this guy?)
+1 Academy Rector <- Sideboarded out 14 out of 14 rounds
+1 Worship        <- Sideboarded out 13 out of 14 rounds
+1 Thrull Surgeon 
+3 Wall of Roots
+2 Tradewind Rider
+1 Spike Weaver (Didn't fog with this once...)
+1 Ashen Ghoul (Is this deck starting to look like I built it the morning
+before missing doubles of several crucial cards?)
+1 Krovikan Horror
+1 Phyrexian Plaguelord
+1 Deranged Hermit (MVP as usual, I can't count the number of times this
+guy beat down)
+2 Spike Feeder (Right number)
+1 Spirit of the Night (last minute addition... very much worth the while)
+1 Wood Elf     
+4 Bayou
+1 Phyrexian Tower
+4 City of Brass
+1 Gemstone Mine
+1 Tropical Island
+8 Forest
+4 Swamp
+
+SB
+2 Null Rod (Oh GOD MVP)
+1 Vampiric Tutor
+1 Lobotomy
+1 Spike Feeder
+1 Sphere of Resistance (Pebbles or no?)
+1 Scragnoth
+1 Dread of Night
+1 Engineered Plague
+1 Sacred Ground
+2 Ebony Charm 
+1 Bone Shredder
+2 Emerald Charm
+
+In hindsight I made a few errors in my deckbuilding considering the
+metagame but I felt my version was far superior to many of the recsur
+variants and the tour (I'm not sure about the Trix deck yet, at first
+when I saw it I was amazed but I'm beginning to wonder at its
+consistency). 
+
+So. Where was I? I arrive in Chicago at about 10PM Thursday, beginning
+to get seriously worried about finding the cards I need for my deck.
+Thankfully I find the cast of #mtgss and they hook me up with everything
+I need :). A little bit of playtesting and then a couple hours of sleep
+later I find myself checking the pairings for my first opponent.
+
+Round 1 - David Ruzic (Oath)
+David's a pretty nice guy and this is his first PT. He's a pokemom.
+Game 1- It soon becomes apparent that he's playing standard oath. That's
+okay I think, I've playtested the matchup I know what to do. He reads my
+recurs and survivals and says "Wow... that's a good combo... I haven't
+playtested against that... " Huh. Well after keeping a weak draw I am
+swimming against the tide. Finally thanks to his own oath I managed to
+flip a Tradewind into play. Usually that's game (especially when I force
+through a second!) but he plows them both and eventually takes me from
+20 to 0 with morphling as I can't quite do the last few points in time.
+He was randomly countering some wall of roots and stuff. I was dieing
+for a survival/recur/death/vamp and one of them at any point would have
+won me the game in almost all certainty. But c'est la vie as the french
+say :/. 
+Game 2- We have all of 5 minutes. I had just gotten a lobotomy off when
+time was called. Three turns was not enough.
+
+Matches: 0-1  Games: 0-1-1 Standing: 253
+
+Great, so much for "the plan" (17-0).
+That was a little bit of an annoying match up since in testing I usually
+had little problem with oath. It's just a matter of forcing something
+through. Usually a survival on its own will win you the game if it
+resolves. If that fails a death, a recur or a Tradewind with a bit of
+backup can also do it. 
+
+Round 2 - Matt Jendro (Blue Combo)
+Jilted and vengeful I am ready to bust some heads... (In a best 2/3
+duel of course). Matt is quiet. He looks like the type that would
+pretend to be your friend and then rip your head off with no second
+thought!
+Game 1- I Thrull surgeon him. Thwart, Intuition, Intuition, Illusions of
+Grandeur and Donate?! What the... I end up racing him with an Ashen
+Ghoul, a Krovikan Horror and an Academy Rector. I do the final point of
+damage with my last mana on my last turn after paying the cumulative
+upkeep for 4 turns! Whew! Usually this deck is a great matchup for
+survival since a Spike Feeder is basically game. 
+Game 2- Thrull Surgeon becomes a rapist, Recur Recur Recur. Finally I
+whittle the counters out of his hand and then Vamp for a lobotomy.
+Windmill slam it down onto the table and he has to tutor for his last
+force of will (the others were intuitioned for) to counter it. I finish
+him off with relative ease shortly thereafter by emerald charming his
+illusions in response to it coming into play. 
+
+Matches: 1-1 Games: 2-1-1 Standing: 216
+
+Round 3 - Sorry, forgot name and the sideboard's round 3 pairings link
+is broken :(                     
+(Drawgo)
+
+He is an English guy playing traditional mono blue Drawgo.
+Game 1- He is a little landlight. I get survival in play quickly 
+and that is game vs mono blue game 1. I set up horror recursion, get out
+a pair of tradewinds, orangutan his masticore and then finish him off.
+Game 2- Survival 1 is countered. Survival 2 is countered. Survival 3
+resolves. I thrull surgeon him and then when the coast is clear after
+baiting him for a while I vamp for a null rod and then survival for a
+Scragnoth. He scoops. 
+
+Match: 2-1 Games: 4-1-1 Standing: 157
+
+Mono blue is usually a good matchup for this deck as a Survival at
+pretty much any point during game 1 usually means the win. Plus Null
+Rods are incredible in this matchup. (No masticore/keg/disk/furnace)
+
+Round 4 - Masayuki Higashino (Blue Combo)
+
+Ah the Japanese. Always a pleasure.
+
+Game 1 - I Surgeon him early. Looks sort of like a bad mono blue deck.
+He has a thwart, and impulse or two, a counter and a force. I take the
+force and eventually get out a Tradewind and some other creatures. I
+have an active Tradewind but since he is at 8 (and hasn't played any
+nonland permanents so far this game) I just decide to hit him for 4 so I
+can finish him off next turn. ...Right? He untaps... mana vault...
+Illusions of Grandeur.. Donate. Great. Freakin' wonderful. I'm at 17
+from cities and have a survival and a recur in play with 5 mana on the
+board (2 of which are Cities of Brass). He's at 24 now. I end up having
+to manage my mana very carefully, return one of my creatures to my hand
+via Tradewind, survival it for a feeder, survival the feeder for a wall
+of roots... Pay the cumulative upkeep.. Recur the feeder.. Gain 4.. Take
+20 during my next upkeep. Stay at 1... Lobotomy him. Take Illusions.
+Return my cities to my hand via Tradewind to avoid death by mana short.
+Win. 
+
+Game 2- I think I'm all great with my extra lobtomy and emerald charms.
+Until he inutuitons for Morphling on turn 4. Uh oh. To make a long story
+short, he wipes the floor with me while I'm sitting holding 2 Emerald
+charms all game. 
+
+Game 3- We shuffle a lot. Time. 
+
+Match: 2-1-1 Games: 5-2-2 Standing:
+
+Can't complain, he outteched me. 
+
+Round 5 - Lionel Benezech (Suicide Brown)
+On the subject of outteching OH MY GOD. This has got to be one of the
+coolest decks I saw in Chicago. 40 Artifacts, 20 Colourless lands. 
+Lionel is a polite Italian from Team Mishra.
+Game 1 - Turn 1 smokestack, turn 2 a bazillion mana, turn 3 well of
+knowledge, turn 4 masticore with me with no permanents on the board. :0
+Game 2 - He thinks he's "all that and a bag of potato chips"... that is
+until I vamp for Null rods >:). Null rod? He scoops shortly thereafter.
+Game 3 - Haha I think to myself... I have the vamp in hand and null rod
+will be out turn 3 or before... He goes turn 1 Ancient tomb, Mana Vault,
+Monolith, Key, Cap, Cap you! Takes out the Rods and a lobotomy. After
+that he just wipes the floor with me. Null Brooch is a little painful
+:[!
+
+Matches: 2-2-1 Games: 6-4-2 Standing: 177
+
+Well, I'm upset about being in a crappy position but I wholeheartedly
+admit that match was his.   
+
+Round 6 -  Jody Dunville (RecSur)
+Ah Recur. I find my variant of the deck is particularly strong in the
+mirror match due in part to both the tradewinds and the deaths. 
+Game 1- I get survival, nuke his survival. Tradewind, Hermit etc etc
+etc. 
+Game 2- I mulligan. He gets survival. All I have are some random elves,
+a recur and a hermit. Ahh the Hermit. Somehow, I manage to generate
+enough Squirrel tokens through the recur/hermit combo to race his
+Verdant Force and my army of furry rodents tears him to shreds. Close
+game, if he had taken a little less time to get the verdant safely into
+play it would have been lights out for me.  
+
+Match: 3-2-1 Games: 8-4-2 Standing: 128
+
+The Recur vs Recur match is very complicated and is hard to describe but
+the key is a stable mana base. Though the player with Survival has the
+upper hand in developing the mana base, the other player can still win. 
+
+Round 7 - Rich Frangiosa (Tinker)
+
+Rich looks like an okay guy and I've heard his name somewhere before. He
+mentions how he will be doing after he finishes me off.
+
+Game 1- It soon becomes obvious he is playing some Red/Blue tinker
+variant. I go Survival, Uktabi, Tradewind, Hermit. Boom Boom Boom. 
+
+Game 2- Null rods... all right... He gets off a turn 2 cap but it
+doesn't matter, I have the rod in my hand along with a survival. Things are
+looking good. I play out a couple walls of roots next turn and then a
+null rod. Now I've assured myself it's just coasting from here on in. So
+at the end of the turn I put a counter on my wall of roots... say
+survival.. pick up my deck and... Hmm. How to put it...
+
+"One of the big controversies for the weekend was the severity of
+penalties on a plethora of violations. In one example, a player did not
+actually have a Survival of the Fittest in play, and tried to use a Wall
+of Roots to search his library for a creature (a fake "Survival"). When
+Fairbanks was called over, the player received a Warning..."
+
+yeah well. That was me. :/
+
+I somehow thought I had a survival in play and tried to use it. I ended
+up getting three warnings for separate things but no game loss. What can
+I say? I'm not usually a sloppy player but it had been a long stressful
+day after a night of little sleep. I can't justify it but I can say it
+was a legitimate mistake and that it's the first time I've done
+something so stupid in a big tournament. Rich "doesn't agree" with the
+judge's verdict and "concedes".  
+
+Match: 4-2-1 Games: 10-4-2 Standing: 95th
+
+My shitty tiebreakers allow me to cruise into day 2 with room to spare
+(95th) :>
+
+I won't bore you with my social doings between the round of 7 and 8.
+(you're welcome)
+
+Round 8 - Gary Mise (Tinker)
+Gary Wise has a good heart. I bet he gives to charity.
+Game 1- I mulligan. He gets turn 2 processor. Though I have survival, I
+can't deal with the two tokens already on the board and my last ditch
+Worship gets Leaked. 
+Game 2- Double Mulligan. He gets turn 2 colossus. It gets to the point
+where if I had a living death I would likely win the game (after all of
+my creatures are dead and he had a masticore) but I don't. (And he did
+have a hurkyll's recall, I'm not sure if that would have done it
+though). I need Null Rods. Lots of 'em. 
+
+Match: 4-3-1 Games: 10-6-2 Standing: 96 (I dropped 1! :()
+
+Round 9 - BPFlores (PT Junk)
+Flores is just coming off a loss from my good friend Jay Elarar playing
+Replenish. He TDed Replenish two games in a row the turn before he was
+to die! What a miser! Flores looks shaken. On another note, Toby Wachter
+is playing (from what I know...) Flores' deck card for card and INSISTS
+that it beats recur handily. Time to find out!
+Game 1- Survival. Tradewind. Plaguelord. Spirit. Death. His Simian
+Grunts don't cut it.
+Game 2- He is forced to Consult for a Swords to remove my Hermit from
+the game before I start Recurring it. It doesn't matter though as Spirit
+gets recurred into play and I win without too much trouble.
+
+PT Junk. The deck of the pro tour? You decide.
+
+Match: 5-3-1 Games: 12-6-2 Standing: 75 
+
+Round 10 - Mark Ligtvoet (Drawgo)
+He doesn't speak english, but he's a nice guy. 
+Game 1- He kicks my ass. I'm landlight and without survival. He busts
+out Back to Basics to boot. Who does that? It actually started out okay.
+I had a couple of birds out when he played a powder keg. I untapped and 
+lobotomized him, took his counterspells. Next turn he blew the keg and I 
+couldnt really recover.
+Anything I played was either countered or treacheried. Mono blue is 
+actually a pretty good matchup but you have to have decent draws.
+
+Game 2- He beats me down. Tons of counters, me without survival and him
+with a magpie flying over my walls. I'm naked without survival. Naked I tell
+you. 
+
+Matches: 5-4-1 Games: 12-8-2 Standing:85
+
+Round 11 - Mike Pustilnick (Necro)
+I saw him playing Necro the match before and I feel that the matchup
+isn't too bad for me so I feel okay about it.
+Game 1- I wipe the floor with him, he stalls at three land after
+duressing me once or twice and is without a Necro. Though I don't 
+have survival I just lay the beats with a feeder, a horror and a ghoul. 
+Game 2- I keep a landlight hand and he Rituals a Necro, consults for a
+duress and 'quakes all my land. I manage to get a Null Rod out but it 
+doesn't matter and I get drained out.
+Game 3- Long game. I get my card, he gets his. I get out a Tradewind and
+some mana creatures and things are looking good until he perishes. I save 
+one with the Tradewind but it's starting to feel like I'm pushing 
+against the tide. His skirge beats me up after tearing down the Tradewind 
+with the assistance of a drain. He knows from an earlier duress (that 
+nailed the only recur I've seen so far) that I have an Orangutan in hand and he
+plays around it appropriately, casting a masticore with 7 land. 2 left
+to regenerate and 1 left for the ebony charm I know he has from a thrull 
+surgeon. I untap, Lay my orangutan to tap his 'core. Attack him for 3 
+getting him down to 1. He untaps, pings everything I have to death except 
+my feeder (which I have to sack to stay alive) and then with me at 2 and 
+him at 1 (me with a city, a swamp and three forests in play and him
+with 6 tapped swamps and one untapped) he casts an ebony charm on my 
+graveyard, taking my feeder, Krovikan horror and other random card. A play 
+which just won me the game. You see, had he SAVED the ebony charm, if I had 
+used the survival on the board next turn to get the only thing I could to 
+kill him-Ashen Ghoul and then cast it using my city he could have charmed 
+me in response and won. Same sort of situation, I untapped and drew a
+death. Cast it going down to 1 and attacked with a spirit of the night.
+Whew 
+This was one of those matches that you look ban on and still cringe when
+you think about how close it was and how much it could've cost you.
+
+Matches: 6-4-1 Games: 14-9-2 Standing: 70
+
+Round 12 - Jeff Cunningham vs David Price(sp?) (Suicide Black)
+
+Well if it isn't the original Goblin King/King of Beatdown David Price. 
+I'd seen he was playing hatred and though I feel this is a good matchup
+I was a little nervous about the kind of draws he may be able to get.
+Game 1 - He has a weak draw. I get out a pair of feeders, an ashen ghoul and a
+Plaguelord which races his sarcomancy and dauthi horror until he plays a
+negator at which point I death just to clear the air and gain some life. 
+
+Game 2 - He has a decent draw. I get out some walls and feeders but am
+finding it hard to keep finding chumps to deal with Negator and I don't 
+have a survival out. My only hope is that he doesn't have a duress for the 
+worship in my hand, or some way to kill the bird I have in play. I get out 
+a couple more GREEN creatures into play and worship is the only
+thing keeping me from being smashed into a fine powder. The only thing
+in his deck that could kill me now is perish. And I assume he has perish in 
+his deck. On one turn he takes a long time to think. Then scoops. He shows 
+me the Consult in his hand and tells me he boarded out perish but was going 
+to consult for it just to give me a scare. Good thing he didn't I 
+would've crapped my pants ;).
+
+Matches: 7-4-1 Games: 16-9-2 Standing: 55
+
+Round 13 - Jeff Cunningham vs Trey Van Cleave (?)
+Game 1- He starts slow with some multilands while I get a nice draw with
+Survival. I'm a little worried he's playing combo and I Thrull Surgeon him. 
+River Boa, Shock, Cursed Scroll and Disenchant?! I just get a Krovikan 
+horror, Tradewind or two, a deranged hermit and then squirrel hoarde him. He 
+gets out a Dwarven Miner but I have enough basics that it isn't even a 
+nuisance. 
+Game 2- Boas and shocks get worked by squirrels some more :). 
+
+Matches: 8-4-1 Games: 18-9-2 Standing: 40
+ 
+Whoa. After being 96th after round 8 it looks like I have a shot at top
+32... Just one more
+to go.
+
+Round 14 - Jeff Cunningham vs Mike Hron (StormSurvival)
+Mike Hron has just lost his last 3 matches or something nuts like that.
+He's on his way down and I'm on my way up. If you haven't seen this guys 
+deck yet it's pretty cool. A bunch of squees and survival combined with 
+firestorms and stormbinds pack a punch.
+Game 1- I know his biggest chance against me is firestorm. I lobotomy
+him and he firestorms away the good part of his hand. I take a boa he 
+left over (only 3 targets on the board for the storm) and then fill my 
+graveyard with a survival and death up.
+Game 2- He gets out a Stormbind with a Squee in hand and neither of us
+have survivals. I do on the other hand have a Recur and a Deranged 
+Hermit so I'm making a heap of squirrels while he's trying to finish 
+me off with a 'bind. I kill him the turn before he can kill me by 
+Squirrel Recursion and a Krovikan Horror. Squirrels don't
+take no for an answer.
+
+Matches: 9-4-1 Games: 20-9-2 Standing: 30
+
+So I end up 30th, get around 1300$ and have an overall blast in Chicago.
+Good times were had by all. 
+
+Props (Take a deep breath now)
+Geddes Jeremiah Cooper - Tennis ball head :D
+Jasar "Jazzy" Elarar - Back on the 'rez they call him Big Chief Miser
+Terry Lau - Who scoops on turn 2? ;)
+Peter Radjonic - I'd say you're out of the rut
+Peter Danforth - I'd like to order some chicken pancakes with a side of
+plump meaty prunes
+Ptr - "Mise M. Miserson's Sticky Kart Mise Mise Mise"
+Ben Stark - Few men are dum...er.. brave enough to WW
+Sean Keady - Who plays Palinflare? Honestly
+Blake Quelle - I wish I could've seen you dressed like a pimp in top 8
+:)
+Toby Wachter - PT Junk was NOT THE TECH
+Steve Hirsch - As we speak I'm emailing the DCI about your playing
+Ironman in sanctioned play!
+Evan Stern - Okay. Who loses in the semifinals of the JSS when their
+opponent expunges their masticore? Or who doesn't treachery a creature
+going to deal them lethal damage next turn? The one and only "Lil
+Devil"... Jew In Space. "Gay Sex or no?"
+Ryan Fuller - What random doesn't pay their masticore upkeep? ;) I think
+you subconcsiously can't handle the pressure involved in the top 8 :)
+Nick Weber - Bayous :D
+Troy Gottel - This guy, he goes 0-3-1 and still insists his oath deck
+was the best deck to play
+Pancake House - The original :)
+Mike Heffern - Every night I dream about your frilly private boys school
+hair. 
+Jason Simard & The Winnipeggers - Winnipeg, magic captiol of the world
+(home of Limp Bizkit look alikes :])
+Everyone that picked me in fantasy draft! - For believing in me 
+Fink and Sam - The PTs biggest misers
+Altoids - Breakfast, Lunch and Dinner
+Bob Maher Jr - Who comes back from that like it's nothing?
+Anyone I forgot - Because you know I didn't mean to
+
+Slops
+Brian Davis - Can I have 10,000$ too? (j/k good finish etc)
+The Hotel Staff - Snob or no?
+Eddie - Whoever you are
+
+That's all for now. See you at GP Seattle and PTLA. 
+
+And remember, I'm not only the founder, I'm also a member of the Misers
+Club for Men.
+
+Jeff Cunningham
+(ffeJ on IRC)
+if you've got a beef, comments or are just feeling lonely email me at
+kbcunning@home.com
+
+[      Trophy Case          ]
+[37th JSS Worlds 1998       ]
+[11th JSS Worlds 1999       ]
+[5th Canadian Nationals 1999]
+[30th PTChicago 1999        ]

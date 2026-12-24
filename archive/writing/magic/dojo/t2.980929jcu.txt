@@ -1,0 +1,275 @@
+Subject: Tourney Report, JSS Chicago, Top 8
+Date: Tue, 29 Sep 1998 00:49:24 -0700
+From: Jeff Cunningham <kcunning@direct.ca>
+To: fkusumot@ix.netcom.com
+
+So yeah, I went to PT chicago. Okay okay, I didn't play in no "Pro Tour" but
+I did play in the ever-exciting and fashionable JUNIOR SUPER SERIES...yay!
+I left vancouver at 6AM friday, I got a shitty flight cuz I left it to too
+late but I got there early enough and I had tons of time to watch the PT and
+play in side tourneys and stuff... I'd qualified for the JSS a while ago and
+have had a deck being made for a long time...
+I practiced with fellow member of the two person 'Team Chimney Sweep' Julian
+Macleod Fane and also a little bit online with the newly formed Team Digital
+Boy. I pretty much thought the metagame was going to be CMU blue/Cuneo,
+Recur Seldon Style and maybe a bit of sligh. I wanted something that could
+beat the recur/survive decks and the CMU... I liked Living Death decks but
+found I just couldn't get enough of an edge vs other Survive/Recur decks. I
+tried lots of things and then eventually stumbled on the underused
+overpowerd fallen angel. Once I scoffed at it but now I understand. Other
+Recur/Survive decks CANNOT deal with it. With a living death it gives you
+complete control vs them. There was still the problem of CMU blue but I
+devoted about 9 SB slots for it and was able to beat is almost 85% after SB
+in practice and it was all good. Sly was also favorable. I took out the
+settlers because I find that they are too vulnerable. They either get
+manowared/nekked/firestormed/whatever vs other death decks, and even if they
+don't they use up all of your mana for a turn and take out 2 or 3 land! Vs
+control you have thrull surgeon to volrath's stronghold or recur. The
+Settler is not neccesary with fallen angel.
+Anyways, before I had to play in the super series on sunday I got to watch a
+lot of the pro tour and lots of cool things happend, namely: Funnnng! Fung
+is this guy from Vancouver BC (where I live) who plays at out game place.
+It's his first PT and he's been trying to Q for like ever. He gets beat by
+everyone at the store (even Paul Meyers!) but has been practicing at draft
+and it getting to be pretty good... Anyways, he kicks MAJOR ass an is like
+8-0-2 in the first ten rounds. He is just taking EVERYONE down. Someone even
+writes on the standings (where Fung is #1 instead of finkel for like the
+past 9) with a big arrow "This Guy Isn't finkel!!". We talk about shirts for
+fung and I think the best would be a big picuture of his head then below
+"Who is this guy?". Anyways at this point, Ryan Fuller (also from Van, BC
+and the same store) comes to him. He needs to win his next four matches to
+make top 8. He kneels before fung and swears allegiance to Team Lucky
+Bastard and then gets blessed. Needless to say he goes 3-0. And then...
+
+He looks at the standings. It is apparent that he and Randy Buehler are
+playing next round. They try to do some math to see if they can draw. They
+are still working it out when the pairings are posted and indeed they are
+playing each other. They sit down to play and talk some more. Ryan then asks
+Gurney (Yet another vancouver guy) to go see if they can draw. Gurneys
+leaves then Ryan thinks it over and says "I have to play" and they start to
+shuffle. Gurney walks back "You have to play" he says. Buehler thinks whilst
+shuffling. He calls over a judge. "Is that outside assitance? I think that's
+outside assitance.". Ryan is like "what??!!". Did I mention that this is a
+feature match? The judge says he'll check and confers with like Mark
+Rosewater or something. Rosewaters comes over to the table and says it's no
+big deal. Buehler is whining about rules enforcement and this and that and
+ryan is visibly upset. Rosewater gets another judge and they speak to ryan
+and buehler seperatly. Ryan is really angry now and buehler continues to
+argue his point. I watching this and I just like whatever. Don't ask me on
+WHAT basis but... Ryan gets a game loss. For having gurney tell him that he
+has to play, after deciding to play. He gets a game loss. He is visibly
+pissed. Buehler won't even look at him. Game 2- Buehler comes out fast but
+Ryan jussssst pulls it out with emphemeron. Game 3- Buehler lays out the
+beats quick while ryan stalls early, slowing the beats with a mana leak and
+later a power sink I think. He Stalls the beats completly with a wall of
+nets the busts out Emphemeron. There is a huge crowd watching. Buehler has a
+Spike Weaver in his hand but appears to be saving it. Once it hits the board
+he has this game almost for sure as he just took out the wall. He casts it.
+I'm like crap, that's so game ...but then... Ryan taps his mana... Dissmiss..
+The crowd cheers. He hits for the last 4. That's game. Ryan knocks buehler
+out of the top 8. Pow. Now THAT's A B_TING.
+
+At this point I get blessed by fung. I belive ! I belive!!!
+
+***
+
+So, here's the deck...
+
+It is designed to beat other Survial/Recur decks. The Fallen Angel and Extra
+living deaths help to do that. Most survive recur decks have very few ways
+to deal with a fallen angel. Manowar will deal with it temporarily,
+tradewind can deal with it but how long is that going to stick around and
+also spike weaver but that bad boy is prone to a 'taaling (after surgeoning
+out the recur of course).
+
+SSDeth
+1 Fallen Angel (Old Skool)
+3 Death
+4 Recur    \___ good combo ;)
+4 Survival /
+2 Firestorm
+1 Cloudchaser
+1 Uktabi Orangutang
+1 Spike Weaver
+2 Spike Feeder
+2 Wall of Roots
+3 Wall of Blossoms
+3 Manowar
+2 Tradewind (with the manowars, walls and 2 tradewinds you can play this as
+a Tradewind sorta thing which actually happend more than you would think)
+1 Verdant Force
+1 Spirit of the Night
+4 Birds
+1 Thrull Surgeon
+1 Nekkrataal
+1 Vamp Tutor (Survial #5, last minute change for another edge vs Recur decks)
+1 Volrath's Stronghold (Didn't use ability all day :/)
+1 Undiscoverd (I wouldn't want more)
+3 City of Brass (Fine)
+3 Gemstone Mine (Fine as well)
+3 Reflecting Pool (Dandy)
+7 Forest (Enough)
+2 Swamps (Never got too many)
+2 Underground River (Not too shabby)
+
+SB
+2 Boil
+1 Hall of Gemstones
+3 Pyroblast
+1 Warmth (Last minute change, never used)
+2 Emerald Charm (Last minute addition, and thank god I did)
+3 Lobotomy (In 80% of my matches)
+2 Furnace (In 50% of my matches)
+1 Shard Pheonix (ok, a nice safeguard to have)
+
+If I were to make a change, I would take out a tradewind for a maindeck
+lobotomy (you can tutor for it if need be).
+
+Vampiric tutor is really cool. Use it vs Cuneo, they will be like, okay I'll
+just counter what you get... Get a volrath's stronghold, begin rapeage. Well
+that's the idea at least. ;D
+
+Everything goes just peachy and we start promptly and all that.
+
+No names, I'm lazy K?
+
+Round 1 - - Recur/ Survive
+Game 1***
+After he plays a turn 1 bird I know what he is playing. He gets a really
+good draw, Bird, Survival, Recur... I have just a survial but think I can
+hold him off. His first turn land is a gemstone... Turn 2 He plays a
+survival and during my discard he ditches something to get spirit of the
+night. On his turn he plays a volrath's stronghold (He now has out
+Stronghold, Reflecting Pool and 1 Counter Gemstone). And plays a recur,
+ditches spirit for a cloudchaser and sacs the bird then hits me for six. End
+of his turn I get a manowar. Manowar it and he doesn't have another land. I
+bust out and finish with a big angel I think.
+
+SB - In: 3 Lobotomy, 2 Furnace / Out: ???
+Game 2***
+We are both sort of mana hosed. I can't, for the life of me get a non-forest
+land. Thankfully I have a bird out and have a shakey survial/recur thing
+going. If he gets a surgeon out I will have some trouble. He plays orcs but
+those are easy to deal with and I just manowar them a couple of times. The
+game goes longer, I draw a multiland and begin to achive control, negating
+everything he does with my creatures and beating him around a little. He
+volrath's a surgeon on top of his deck then surgeons me.. I smile and show
+my hand - 3 Recurs and a Vampiric tutor. He whines then pulls the vamp. Next
+turn pick up a lobotomy, take out your recurs, then on his next turn he
+concedes.
+
+Matches: 1-0, Games: 2-0
+
+Julian is 0-1 (lost to a death deck with lhurgoyfs!!!), Alex 'What a b_ting'
+Mitchell is 1-0, and Kevin (?) is 1-0 also.
+
+***Round 2 - -Recur/Survive
+Game 1- My draw is crap, like no 'combo' cards but lotsa land and feeders
+and stuff. I get out a wall a feeder and a tradewind and just start working
+him. He is playing Recur/Survive and it is apparent his draw was as bad/
+worse than mine. Eventually I get a survival. And on Recur vs Recur if one
+has a survival and one doesn't it is just over.
+
+In/ Out see Match 1
+
+Game 2- He goes turn 2 Thrull surgeon, Turn 3 Surgeons me, Turn 4 Surgeon,
+Turn 5 Surgeons me.
+That sounds pretty good but he never got more than 2 land out. :/.
+
+Games: 4-0 Matches: 2-0
+
+Julian is Out 0-2!! <Gasp in horror> Alex Mitchell is 1-1 and so is Kevin
+
+***Round 3 - Justin Hadlock - Cuneo blue splash black for Derelor and Lobotomy
+Game 1- I get a weak draw and just can't put any pressure on. It is a very
+difficult first game to win anyways so I don't feel that bad when I get rocked.
+
+In: 3 Pyro, 3 Boil, 1 Hall of Gemstones, 3 Lobotomy Out: Manowars, Nekk,
+Couple walls, Firestorm...
+
+Game 2: I mulligan. I draw no SB cards or pressure. He quickly takes control
+and beats me :~(.
+
+Games: 4-2 Matches: 2-1
+
+Alex and Kevin are now also out. It is just me now.
+
+***Round 4 - - PandeNaught
+I see him shuffling. I see a dreadnaught. I see a pandemonium. uh oh.
+Death is NOT good vs this.
+Game 1- I try to get out 2 feeders to get to the safety of 26 life but it is
+not to be. He goes off turn 4 I think and I have nothing to stop him.
+He is a cocky mean little guy, counting my sideboard and stuff..
+In goes Emerald Charm and Phyrexian Furnace Out goes Manowar and Firestorm I
+think.
+
+Game 2- He goes off FAST, Execpt this time, in response to his Dreadnaught
+(with Pande in play) I emerald charm the Pandemonium. He plays another
+pandemonium and restores his naught and knocks me too 8. He has 4 or so
+turns to draw something and I am sorta nervous (If Fung had not blessed me I
+certainly would've lost ;) ) but he doesn't draw anything. The turn after I
+kill him he flips over his top card - Dreadnaught...
+
+Ooh ominous huh?
+
+Fung power must be used for the forces of good, not evil!
+
+Game 3- I get a crappy draw. A couples walls of roots, some forest an
+emerald charm a lobotomy and a reflecting pool. I start slow and he goes for
+the combo, Again I pop off the pande in response to the much dreaded naught
+but this time... He Restores BOTH and busts out a pandemonium and tutors for
+another naught with his spare mana. I feel the fung power swell in me...
+Pick up... Underground River. Drop in, Lobotomy you.
+He pauses a minute. Then mutters angrily "I hate you" then picks up his cards...
+
+:D
+
+Matches : 3-1 Games :6-3
+
+Match 5 - -Suicide Black
+This is it do or die! Oh wait a minute, I'm playing against suicide black.
+Hmmm, looks like I won't be dieing.
+
+Game 1- I bounce or kill every creature he plays and eventually kill him
+with a fatty.
+
+SB: In Shard /Out Fallen Angel
+
+Game 2- Best game of the tourney.
+Him - Turn 1 Sarco
+Me- Turn 1 Bird
+Him - Turn 2, no land, hit you for two.
+Me- Turn 2, drop a wall of blossoms.
+Him - Turn 3, Paralyze wall, hit you for 2.... no. I firestorm it and him
+for 2. Discarding living death and spirit of the night.
+Me- Turn 3. Recur, Sac Paralyzed wall, bust out spirit,
+He concedes.
+
+Turn 3 kill!!
+:D
+
+Matchs: 4-1 Games: 8-3
+
+Round 6- -CMU blue
+I think I can win but I am NOT taking any risks.
+
+Draw.
+
+Match: 4-1-1 Games: 8-3-1
+
+I finish 6th seed.
+
+So. I go all expense to orlando or wherever it is this year. Fung finishes
+3rd after taking down finkel, ryan is 6th. I just found out my standard
+ranking is above 1900 and I like urza's sage...it's all good.
+
+Jeff Cunningham
+Vanouver BC CANADA
+kcunning@direct.ca
+Team Digital Boy
+Team Chimney Sweep
+Team Frickin' Lazer Beams
+
+Jeff Cunningham
+http://members.xoom.com/DoomOf_Fools/TDBintro.html
+http://www.geocities.com/Area51/Dunes/5604/

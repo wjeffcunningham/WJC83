@@ -93,6 +93,42 @@
       "format": "text",
       "url": "./t2.980111jcu.txt",
       "unavailable": true
+    },
+    {
+      "filename": "t2.990610jcu.txt",
+      "title": "Tournament Report - JSS - 11th",
+      "author": "Jeff Cunningham",
+      "source": "The Dojo",
+      "date": "1999-06-10",
+      "format": "text",
+      "url": "./t2.990610jcu.txt"
+    },
+    {
+      "filename": "pt.991209jcu.txt",
+      "title": "PT Chicago Report - 30th",
+      "author": "Jeff Cunningham",
+      "source": "The Dojo",
+      "date": "1999-12-09",
+      "format": "text",
+      "url": "./pt.991209jcu.txt"
+    },
+    {
+      "filename": "t2.980929jcu.txt",
+      "title": "Tourney Report, JSS Chicago, Top 8",
+      "author": "Jeff Cunningham",
+      "source": "The Dojo",
+      "date": "1998-09-29",
+      "format": "text",
+      "url": "./t2.980929jcu.txt"
+    },
+    {
+      "filename": "bha.980724jcu.txt",
+      "title": "History of Mike Long Articles",
+      "author": "Jeff Cunningham",
+      "source": "The Dojo",
+      "date": "1998-07-24",
+      "format": "text",
+      "url": "./bha.980724jcu.txt"
     }
   ]
 }
